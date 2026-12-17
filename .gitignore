@@ -1,0 +1,17 @@
+# Secrets & environment files
+.env
+.env.*
+*.key
+*.pem
+*.credentials.json
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+
+# Node / Python scratch
+node_modules/
+__pycache__/
+*.py[cod]
